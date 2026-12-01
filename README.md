@@ -1,17 +1,18 @@
-# MiniMock - Create Viral Chat Mockups Instantly
+# MiniMock — UI Mockup Studio
 
 
 
-[![Privacy](https://img.shields.io/badge/Privacy-100%25-success?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/TuShArBhArDwA/MiniMock)
-[![Watermark](https://img.shields.io/badge/Watermark-None-blue?style=for-the-badge)](https://github.com/TuShArBhArDwA/MiniMock)
-[![Built With](https://img.shields.io/badge/Built%20With-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react)](https://github.com/TuShArBhArDwA/MiniMock)
+[![Watermark](https://img.shields.io/badge/Watermark-None-blue?style=for-the-badge)](https://github.com/minianon/MiniMock)
+[![Built With](https://img.shields.io/badge/Built%20With-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react)](https://github.com/minianon/MiniMock)
 
-Create ultra-realistic chat, social media, and AI conversation mockups — instantly, privately, and without watermarks.
+Create visual mockups for interface prototyping, storytelling, and design presentations.
 
-<img width="1918" height="968" alt="image" src="https://github.com/user-attachments/assets/01ea6737-cbb9-47a3-8a1c-afe4bb731e81" />
+[Live application](https://mock.minianon.in) · [Report an issue](https://github.com/minianon/MiniMock/issues)
+
+<img width="1918" height="968" alt="Application screenshot" src="https://github.com/user-attachments/assets/01ea6737-cbb9-47a3-8a1c-afe4bb731e81" />
 
 
-MiniMock is a comprehensive, web-based tool designed for creators, digital marketers, and developers who require high-fidelity, pixel-perfect social media and messaging mockups. The application operates entirely client-side, ensuring total privacy with zero data storage and watermark-free exports.
+MiniMock is a comprehensive, web-based tool designed for creators, digital marketers, and developers who require high-fidelity, pixel-perfect social media and messaging mockups. The application operates entirely client-side, with local rendering and watermark-free exports.
 
 
 ## Perfect For
@@ -95,7 +96,8 @@ MiniMock is built with a lightweight, performance-focused tech stack utilizing R
 
 ```bash
 # Clone the repository
-git clone https://github.com/TuShArBhArDwA/MiniMock.git
+git clone https://github.com/minianon/MiniMock.git
+cd MiniMock
 
 # Install dependencies
 npm install
@@ -105,10 +107,9 @@ npm run dev
 ```
 
 
-## Sponsor
+## Responsible use
 
-If you find this helpful, consider supporting me:
-
+Use mockups for clearly labeled fictional content, design previews and demonstrations. Do not present fabricated conversations, metrics or messages as authentic records, impersonate people, or mislead viewers.
 
 
 ## Design docs
@@ -132,4 +133,4 @@ If my work helps you, you can support it on [GitHub Sponsors](https://github.com
 
 ---
 
-**[Try MiniMock](https://mock.minianon.in)** | **[Submit Feedback](https://github.com/TuShArBhArDwA/MiniMock/issues)**
+**[Try MiniMock](https://mock.minianon.in)** | **[Submit Feedback](https://github.com/minianon/MiniMock/issues)**
