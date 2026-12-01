@@ -1,7 +1,6 @@
 # MiniMock — UI Mockup Studio
 
 
-
 [![Watermark](https://img.shields.io/badge/Watermark-None-blue?style=for-the-badge)](https://github.com/minianon/MiniMock)
 [![Built With](https://img.shields.io/badge/Built%20With-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react)](https://github.com/minianon/MiniMock)
 
@@ -124,13 +123,10 @@ Use mockups for clearly labeled fictional content, design previews and demonstra
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 
+## About the maintainer
 
-## Connect with me
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
 
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
-
----
-
-**[Try MiniMock](https://mock.minianon.in)** | **[Submit Feedback](https://github.com/minianon/MiniMock/issues)**
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
